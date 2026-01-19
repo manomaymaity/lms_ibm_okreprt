@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: aliceblue;
+}
+
+#detailBox {
+    background: white;
+    padding: 10px;
+    width: 90%;
+    margin-bottom: 10px;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+
+}
+
+.con {
+    width: 90%;
+}
